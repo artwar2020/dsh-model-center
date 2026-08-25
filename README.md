@@ -29,6 +29,11 @@
 - 自动寄养挂载 [`@abcdefu_cja/dsh-usage-stats`](https://github.com/abcdefu-cja/dsh-usage-stats) 的计量后端：
   插件退役其 UI 后，`/api/dsh-usage-stats/*` 路由与持久化状态由本插件继续承载，历史用量数据无缝延续
 
+### 🧭 上下文长度（v1.0.1+）
+- 「优惠模型」与「切换模型」列表自动显示每个模型的上下文窗口（`ctx 1M` / `ctx 128K`）
+- TeamoRouter 价格接口本身不带该字段：宿主端从 OpenRouter 全量目录按「精确 id → 目录尾段 id → 规范化名称」三级匹配富化，目录缓存 24 小时
+- 目录中不存在的模型不显示 ctx（不编造数据）
+
 ## 安装
 
 ```bash
